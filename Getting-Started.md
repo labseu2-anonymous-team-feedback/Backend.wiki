@@ -18,7 +18,7 @@ Run the server
 ```
 npm start
 ```
-Tracking the code coverage
+To track the code coverage
 ```
 npm run coverage
 ```
