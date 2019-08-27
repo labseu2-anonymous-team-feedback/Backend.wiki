@@ -4,4 +4,4 @@
 
 **Getting Started**
 
-* [Installation](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki/Getting-Started)
+* [Installation and Run](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki/Getting-Started)
