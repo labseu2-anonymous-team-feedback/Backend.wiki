@@ -1,4 +1,4 @@
-![](images/wiki.png)
+<img src="images/wiki.png">
 
 ## Welcome to Anonymous Team Feedback!
 
