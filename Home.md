@@ -1,4 +1,4 @@
-![](https://pixabay.com/photos/ace-cards-hooded-hood-man-adult-1869825/)
+![](images/wiki.jpg)
 
 ## Welcome to Anonymous Team Feedback!
 
