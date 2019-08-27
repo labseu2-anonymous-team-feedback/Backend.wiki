@@ -11,8 +11,8 @@
 - jsonwebtoken [View Dependency](https://www.npmjs.com/package/jsonwebtoken)
 - passport [View Dependency](https://www.npmjs.com/package/passport)
 - passport-google-oauth2 [View Dependency](https://www.npmjs.com/package/passport-google-oauth2)
-- passport-google-oauth20
-- passport-google-token
+- passport-google-oauth20 [View Dependency](https://www.npmjs.com/package/passport-google-oauth20)
+- passport-google-token [View Dependency](https://www.npmjs.com/package/passport-google-token)
 - cors [View Dependency](https://www.npmjs.com/package/cors)
 - helmet [View Dependency](https://www.npmjs.com/package/helmet)
 - coveralls [View Dependency](https://www.npmjs.com/package/coveralls)
