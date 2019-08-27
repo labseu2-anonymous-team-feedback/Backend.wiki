@@ -22,4 +22,4 @@
 - cross-env (Development) [ViewDependency](https://www.npmjs.com/package/cross-env)
 - jest (Development) [View Dependency](https://www.npmjs.com/package/jest)
 - eslint (Development) [View Dependency](https://www.npmjs.com/package/eslint)
-- prettier (Development)
+- prettier (Development) [View Dependency](https://www.npmjs.com/package/prettier)
