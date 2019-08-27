@@ -4,7 +4,7 @@
 
 Receive feedback that is honest. This is often difficult to get from the peers you work with the most. Protect their identity by giving them anonymity, and receive the genuine feedback you need. The purpose of this project is to provide a Backend for the Anonymous Team Feedback application.
 
-Overview of the technologies used for the backend part of the project:
+**Overview of the technologies used for the backend part of the project:**
 - The server is run using Node.
 
 - Express is a minimalist Node web application framework for building APIs.
