@@ -6,7 +6,7 @@ Run database migrations
 ```
 npm run migrate
 ```
-Run seeds(populating empty database)
+Run seeds (for populating the empty database)
 ```
 npm run seed
 ```
