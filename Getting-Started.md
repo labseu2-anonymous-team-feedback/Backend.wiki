@@ -1,0 +1,25 @@
+Install dependencies
+```
+npm install
+```
+Run database migrations
+```
+npm run migrate
+```
+Run seeds(populating empty database)
+```
+npm run seed
+```
+Run tests
+```
+npm run test
+```
+Run the server
+```
+npm start
+```
+Tracking the code coverage
+```
+npm run coverage
+```
+
