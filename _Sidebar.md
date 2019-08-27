@@ -2,6 +2,6 @@
 
 * [Home](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki)
 
-**Getting Started**
+**_Getting Started_**
 
-* [Installation and Run](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki/Getting-Started)
+* [Installation and Start](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki/Getting-Started)
