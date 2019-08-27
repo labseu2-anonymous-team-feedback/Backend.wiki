@@ -1,4 +1,4 @@
-![](images/wiki.jpg)
+![](images/wiki.png)
 
 ## Welcome to Anonymous Team Feedback!
 
