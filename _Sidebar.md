@@ -2,4 +2,4 @@
 
 * [Home](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki)
 
-**Getting Started
+* [Getting Started](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki/Getting-Started)
