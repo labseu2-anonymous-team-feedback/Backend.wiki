@@ -56,17 +56,18 @@ Receive feedback that is honest. This is often difficult to get from the peers y
 
 ## Dependencies Used
 
-- Node
-- Express
-- SQLite3 (Development)
-- Postgres (Production)
-- Knex
-- Bcryptjs
-- Jsonwebtoken
-- Cors
-- Helmet
-- Dotenv
-- Nodemon (Development)
-- Cross-Env (Development)
-- Jest (Development)
-- Supertest (Development)
+- express
+- graphql
+- apollo-server-express
+- pg(Postgres)
+- sequelize
+- bcryptjs
+- jsonwebtoken
+- cors
+- helmet
+- dotenv
+- nodemon (Development)
+- cross-env (Development)
+- jest (Development)
+- eslint (Development)
+- prettier (Development)
