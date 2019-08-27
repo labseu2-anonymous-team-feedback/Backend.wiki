@@ -40,8 +40,8 @@ Overview of the technologies used for the backend part of the project:
 
 - Nodemon is a utility that will monitor for any changes in your source and automatically restart your server.
 
--Coveralls is a web service to help you track your code coverage over time, and ensure that all your new code is fully 
- covered.
+- Coveralls is a web service to help you track your code coverage over time, and ensure that all your new code is fully 
+  covered.
 
 - Helmet adds a base layer of security by hiding basic info about the API when interacting with it.
 
