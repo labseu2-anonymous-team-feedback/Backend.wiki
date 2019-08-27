@@ -1,4 +1,4 @@
-## Welcome to Anonymous Team Feedback!
+![](https://pixabay.com/photos/ace-cards-hooded-hood-man-adult-1869825/)## Welcome to Anonymous Team Feedback!
 
 ### What is Anonymous Team Feedback?
 
