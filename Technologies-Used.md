@@ -2,7 +2,8 @@
 
 - The server is run using Node.
 
-- Express is a minimalist Node web application framework for building APIs.
+- Express is a minimal and flexible Node.js web application framework that provides a robust set of features for web and 
+  mobile applications.
 
 - Sequelize is a powerful library in Javascript that makes it easy to manage a SQL database. Sequelize can layer over 
   different protocols, for this project we are using PostgreSQL. At its core, Sequelize is an Object-Relational Mapper – 
