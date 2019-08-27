@@ -54,7 +54,6 @@ Overview of the technologies used for the backend part of the project:
 
 - Jest is the library used for writing tests.
 
-
 ## Dependencies Used
 
 - express
