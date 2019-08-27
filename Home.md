@@ -59,13 +59,19 @@ Receive feedback that is honest. This is often difficult to get from the peers y
 - express
 - graphql
 - apollo-server-express
-- pg(Postgres)
+- pg
+- pg-hstore
+- auto-bind
 - sequelize
 - bcryptjs
 - jsonwebtoken
+- passport-google-oauth2
+- passport-google-oauth20
+- passport-google-token
 - cors
 - helmet
 - dotenv
+- uuid
 - nodemon (Development)
 - cross-env (Development)
 - jest (Development)
