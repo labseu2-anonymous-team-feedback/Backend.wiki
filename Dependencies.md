@@ -1,23 +1,25 @@
 ## Dependencies Used
 
-- express
-- graphql
-- apollo-server-express
-- pg
-- pg-hstore
-- auto-bind
-- sequelize
-- bcryptjs
-- jsonwebtoken
-- passport-google-oauth2
+- express [View Dependecy](https://www.npmjs.com/package/express)
+- graphql [View Dependency](https://www.npmjs.com/package/graphql)
+- apollo-server-express [View Dependency](https://www.npmjs.com/package/apollo)
+- pg [View Dependency](https://www.npmjs.com/package/pg)
+- pg-hstore [View Dependency](https://www.npmjs.com/package/pg-hstore)
+- auto-bind [View Dependency](https://www.npmjs.com/package/auto-bind)
+- sequelize [View Dependency](https://www.npmjs.com/package/sequelize)
+- bcryptjs [View Dependency](https://www.npmjs.com/package/bcrypt)
+- jsonwebtoken [View Dependency](https://www.npmjs.com/package/jsonwebtoken)
+- passport [View Dependency](https://www.npmjs.com/package/passport)
+- passport-google-oauth2 [View Dependency](https://www.npmjs.com/package/passport-google-oauth2)
 - passport-google-oauth20
 - passport-google-token
-- cors
-- helmet
-- dotenv
-- uuid
-- nodemon (Development)
-- cross-env (Development)
-- jest (Development)
-- eslint (Development)
+- cors [View Dependency](https://www.npmjs.com/package/cors)
+- helmet [View Dependency](https://www.npmjs.com/package/helmet)
+- coveralls [View Dependency](https://www.npmjs.com/package/coveralls)
+- dotenv [View Dependency](https://www.npmjs.com/package/dotenv)
+- uuid [View Dependency](https://www.npmjs.com/package/uuid)
+- nodemon (Development) [View Dependency](https://www.npmjs.com/package/nodemon)
+- cross-env (Development) [ViewDependency](https://www.npmjs.com/package/cross-env)
+- jest (Development) [View Dependency](https://www.npmjs.com/package/jest)
+- eslint (Development) [View Dependency](https://www.npmjs.com/package/eslint)
 - prettier (Development)
