@@ -1,4 +1,4 @@
-Apollo Server sets up GrapgQL Playground so that you can run queries and explore your schema. Start your local server by running `npm start` and open up the playground in a browser window at http://localhost:4000/
+Apollo Server sets up GraphQL Playground so that you can run queries and explore your schema. Start your local server by running `npm start` and open up the playground in a browser window at http://localhost:4000/
 
 Start by copying the GraphQL query below and pasting it in the left side of the playground. Then, hit the play button at the center to get a response
 
