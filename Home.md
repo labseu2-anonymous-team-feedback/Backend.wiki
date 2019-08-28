@@ -1,6 +1,6 @@
 ## Welcome to Anonymous Team Feedback!
 
-<img src="backend/images/repo.jpg" width="300">
+<img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6d%2FWhio_%2528Blue_Duck%2529_at_Staglands%252C_Akatarawa%252C_New_Zealand.jpg%2F1200px-Whio_%2528Blue_Duck%2529_at_Staglands%252C_Akatarawa%252C_New_Zealand.jpg&f=1" width="300">
 
 ### What is Anonymous Team Feedback?
 
