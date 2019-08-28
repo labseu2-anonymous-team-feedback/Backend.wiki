@@ -64,3 +64,45 @@ Response example:
 
 Now when can copy that token in authorization header and use it for our queries. 
 
+
+***
+
+**Creating a new survey**
+
+Mutation example for creating new survey:
+
+```
+mutation {
+  createNewSurvey(
+    input: {
+      title: "Newest survey"
+      questions: [{ question: "first survey", type: "text" }]
+    }
+  ) {
+    id
+    title
+    questions {
+      question
+    }
+  }
+}
+```
+
+Response example:
+
+```
+{
+  "data": {
+    "createNewSurvey": {
+      "id": "a718e3d9-1ad8-4d39-92c6-a82115b6a870",
+      "title": "Newest survey",
+      "questions": [
+        {
+          "question": "first survey"
+        }
+      ]
+    }
+  }
+}
+```
+
