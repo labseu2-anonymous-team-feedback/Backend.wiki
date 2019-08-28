@@ -65,5 +65,27 @@ Next, we use a pair of curly braces after the query to indicate the body of quer
 
 What's awesome about GraphQL is that the shape of your query will match the shape of your response. Try adding and removing fields from your query and notice how response shape changes.
 
+***
 
+Now, let's write a query that accepts an argument. Copy the query below and paste it in the playground. Then, click the play button to get a response.
+
+Query example for getting the user by id
+
+`query {
+  getUserById(userId: "136530bc-2d6b-4059-a978-ae49ed663156") {
+    username
+    email
+  }
+}`
+
+Response example
+
+`{
+  "data": {
+    "getUserById": {
+      "username": "amossdale0",
+      "email": "agiacovazzo0@mashable.com"
+    }
+  }
+}`
 
