@@ -102,8 +102,9 @@ Response example
 
 This query returns the surveys of the logged-in user, so it will query if there are surveys of the user that is logged in.
 In this example the particular user has not created any surveys so the query will return empty object.
-Important to note that in order to run this query you need to have already created account and you logged in.
-If you haven't still created account and logged in head over to GraphQL Mutations chapter.
+
+_Important to note that in order to run this query you need to have already created account and you logged in._
+_If you haven't still created account and logged in head over to GraphQL Mutations chapter._
 
 Query example for getting the surveys of the logged-in user
 
