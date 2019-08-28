@@ -6,37 +6,37 @@ Mutation queries modify data in the data store and return a value. It can be use
 
 Mutation example for creating a new account:
 
-`` mutation{
+` mutation{
   createAccount(username:"Petar", email:"random@mail.com", password:"password18") {
     username
   }
-} ``
+} `
 
 Response example:
 
-```{
+`{
   "data": {
     "createAccount": {
       "username": "Petar"
     }
   }
-}```
+}`
 
 
 ***
 
 Mutation example for logging the user:
 
-```mutation {
+`mutation {
   userLogin(email:"random@mail.com", password:"password18"){
     username
     email
     token
   }
-}```
+}`
 
 Response example:
-```{
+`{
   "data": {
     "userLogin": {
       "username": "Petar",
@@ -44,5 +44,5 @@ Response example:
       "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfX3V1aWQiOiJlZjI0NDIyNi03ZWUxLTRjYTYtYjA2Yy0xYjVhNDMwNjNiMjMiLCJ1c2VybmFtZSI6IlBldGFyIiwiaWF0IjoxNTY2OTkwNTAyLCJleHAiOjE1NzIxNzQ1MDJ9.tLr-iC-4z65V_xg1HtZt1ThZSMuLTT9CeGDY0g83bxI"
     }
   }
-}```
+}`
 
