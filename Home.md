@@ -1,6 +1,6 @@
 ## Welcome to Anonymous Team Feedback!
 
-![](images/repo.jpg)
+![](./images/repo.jpg)
 
 ### What is Anonymous Team Feedback?
 
