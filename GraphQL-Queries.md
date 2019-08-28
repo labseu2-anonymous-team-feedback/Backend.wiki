@@ -89,3 +89,30 @@ Response example
   }
 }`
 
+
+***
+
+This query returns the surveys of the logged-in user, so it will query if there are surveys of the user that is logged in.
+In this example the particular user has not created any surveys so the query will return empty object
+
+Query example for getting the surveys of logged-in user
+
+`query {
+  getUserSurveys{
+    title
+    owner{
+      username
+      email
+    }
+  }
+}`
+
+Response example
+
+`{
+  "data": {
+    "getUserSurveys": []
+  }
+}`
+
+
