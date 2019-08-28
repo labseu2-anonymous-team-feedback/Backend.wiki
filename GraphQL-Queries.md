@@ -4,16 +4,19 @@ Start by copying the GraphQL query below and pasting it in the left side of the 
 
 Query example
 
-`query{
+```
+query{
 getAllUsers{
   username
   email
 }
-} `
+} 
+```
 
 Response example
 
-`{
+```
+{
   "data": {
     "getAllUsers": [
       {
@@ -58,7 +61,8 @@ Response example
       }
     ]
   }
-} `
+} 
+```
 
 When you write GraphQL query, you always want to start with the **operation keyword**(either query or mutation).
 Next, we use a pair of curly braces after the query to indicate the body of query. We specify the getAllUsers and use another pair of curly braces to indicate a **selection set**. The selection set describes which fields we want our query response to contain(in this example username and email).
@@ -71,23 +75,27 @@ Now, let's write a query that accepts an argument. Copy the query below and past
 
 Query example for getting the user by id
 
-`query {
+```
+query {
   getUserById(userId: "136530bc-2d6b-4059-a978-ae49ed663156") {
     username
     email
   }
-}`
+}
+```
 
 Response example
 
-`{
+```
+{
   "data": {
     "getUserById": {
       "username": "amossdale0",
       "email": "agiacovazzo0@mashable.com"
     }
   }
-}`
+}
+```
 
 
 ***
@@ -95,9 +103,10 @@ Response example
 This query returns the surveys of the logged-in user, so it will query if there are surveys of the user that is logged in.
 In this example the particular user has not created any surveys so the query will return empty object
 
-Query example for getting the surveys of logged-in user
+Query example for getting the surveys of the logged-in user
 
-`query {
+```
+query {
   getUserSurveys{
     title
     owner{
@@ -105,14 +114,17 @@ Query example for getting the surveys of logged-in user
       email
     }
   }
-}`
+}
+```
 
 Response example
 
-`{
+```
+{
   "data": {
     "getUserSurveys": []
   }
-}`
+}
+```
 
 
