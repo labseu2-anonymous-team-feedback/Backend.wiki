@@ -65,7 +65,7 @@ Response example
 ```
 
 When you write GraphQL query, you always want to start with the **operation keyword**(either query or mutation).
-Next, we use a pair of curly braces after the query to indicate the body of query. We specify the getAllUsers and use another pair of curly braces to indicate a **selection set**. The selection set describes which fields we want our query response to contain(in this example username and email).
+Next, we use a pair of curly braces after the query to indicate the body of the query. We specify the getAllUsers and use another pair of curly braces to indicate a **selection set**. The selection set describes which fields we want our query response to contain(in this example username and email).
 
 What's awesome about GraphQL is that the shape of your query will match the shape of your response. Try adding and removing fields from your query and notice how response shape changes.
 
@@ -101,10 +101,10 @@ Response example
 ***
 
 This query returns the surveys of the logged-in user, so it will query if there are surveys of the user that is logged in.
-In this example the particular user has not created any surveys so the query will return empty object.
+In this example, the particular user has not created any surveys so the query will return an empty object.
 
-_Important to note that in order to run this query you need to have already created account and you logged in._
-_If you haven't still created account and logged in head over to GraphQL Mutations chapter._
+_Important to note that in order to run this query you need to have already created an account and logged in._
+_If you haven't created an account and logged-in head over to GraphQL Mutations chapter._
 
 Query example for getting the surveys of the logged-in user
 
