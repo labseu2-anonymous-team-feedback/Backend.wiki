@@ -17,7 +17,7 @@ Response example:
 `{
   "data": {
     "createAccount": {
-      "username": "Zivko"
+      "username": "Petar"
     }
   }
 }`
