@@ -1,6 +1,6 @@
 ## Welcome to Anonymous Team Feedback!
 
-<img src="images/repo.jpg">
+<img src="images/repo.jpg" width="300">
 
 ### What is Anonymous Team Feedback?
 
