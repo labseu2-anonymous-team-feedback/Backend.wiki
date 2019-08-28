@@ -6,11 +6,11 @@ Mutation queries modify data in the data store and returns a value. It can be us
 
 Mutation example for creating new account:
 
-```mutation{
+``` mutation{
   createAccount(username:"Petar", email:"random@mail.com", password:"password18") {
     username
   }
-}```
+} ```
 
 
 
