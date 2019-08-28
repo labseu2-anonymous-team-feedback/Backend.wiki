@@ -30,10 +30,11 @@ Response example:
 
 
 ***
-In the following example, we will log in the user. Required fields are email and password. Logging the user is necessary because we will get token for that particular user and later we will set that token in the authorization header.
-Without this token user cannot query for surveys that he created and will not have access to other data because its protected.
 
 **Logging in the user**
+
+In the following example, we will log in the user. Required fields are email and password. Logging the user is necessary because we will get token for that particular user and later we will set that token in the authorization header.
+Without this token user cannot query for surveys that he created and will not have access to other data because its protected.
 
 Mutation example for logging the user:
 
