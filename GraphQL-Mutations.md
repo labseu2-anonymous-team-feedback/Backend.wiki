@@ -7,7 +7,6 @@ Mutation queries modify data in the data store and return a value. It can be use
 **Creating new account**
 
 We will not create a new account, required fields are username, email and password.
-
 Mutation example for creating a new account:
 
 ```
