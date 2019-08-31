@@ -106,7 +106,7 @@ Response example:
 }
 ```
 
-** Reset your password**
+**Reset your password**
 
 Let's say for example you want to change/reset your password, maybe you forgot the password.
 Required fields for resetting the password are newPassword and token. You got the token when you signed in so just copy that token in the authorization header. In newPassword field type the new password.
