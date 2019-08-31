@@ -106,3 +106,30 @@ Response example:
 }
 ```
 
+** Reset your password**
+
+Let's say for example you want to change/reset your password, maybe you forgot the password.
+Required fields for resetting the password are newPassword and token. You got the token when you signed in so just copy that token in the authorization header. In newPassword field type the new password.
+
+Mutation example for resetting the password: 
+
+```
+mutation {
+  resetPassword(newPassword: "password2", token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfX3V1aWQiOiIyZjhiMTEwNy1mMTQ4LTQ5ZjctYWFmMy01MjM1MDhhOGY0ZGQiLCJ1c2VybmFtZSI6ImJlb3d1bGYiLCJpYXQiOjE1NjcyNTU3NzcsImV4cCI6MTU3MjQzOTc3N30.EWAfedMrTQr3xfdqjcI_m0gm0pUiRq8LeravmlFrzqY"){
+    message
+  }
+}
+```
+
+Response example:
+
+```
+{
+  "data": {
+    "resetPassword": {
+      "message": "Password updated successfully"
+    }
+  }
+}
+```
+
