@@ -145,3 +145,18 @@ mutation Verification {
   }
 }
 ```
+
+Response example:
+
+```
+{
+  "data": {
+    "verifyAccount": {
+      "username": "beowulf",
+      "verified": true,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfX3V1aWQiOiIyZjhiMTEwNy1mMTQ4LTQ5ZjctYWFmMy01MjM1MDhhOGY0ZGQiLCJpYXQiOjE1NjcyNTk0NzAsImV4cCI6MTU3MjQ0MzQ3MH0.3ElnO1IL7zWFiYpH239mGxBbEDjSQh79jlLnI4LzQRo"
+    }
+  }
+}
+```
+
