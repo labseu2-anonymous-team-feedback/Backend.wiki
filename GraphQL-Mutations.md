@@ -64,7 +64,6 @@ Response example:
 
 Now when can copy that token in authorization header and use it for our queries. 
 
-
 ***
 
 **Creating a new survey**
@@ -133,3 +132,16 @@ Response example:
 }
 ```
 
+**Verify your account**
+
+To verify the account, the token is required so go ahead and copy the token from login into the token field in mutation and copy it again into the authorization header. These two tokens need to match.
+
+```
+mutation Verification {
+  verifyAccount(token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfX3V1aWQiOiIyZjhiMTEwNy1mMTQ4LTQ5ZjctYWFmMy01MjM1MDhhOGY0ZGQiLCJ1c2VybmFtZSI6ImJlb3d1bGYiLCJpYXQiOjE1NjcyNTkwOTMsImV4cCI6MTU3MjQ0MzA5M30.YZ6YXF_8CLaeLmkJvOWzI1Ploz4DxyWB33PE0OE16OM"){
+    username
+    verified
+    token
+  }
+}
+```
